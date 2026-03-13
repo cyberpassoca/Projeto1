@@ -1,0 +1,81 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    background-image: url(./assets/bg.png);
+}
+
+header {
+    background-color: #1E1F22;
+    color: azure;
+}
+
+.divlogo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.itemcardapio {
+    display: flex;
+    margin: 100px;
+    padding: 20px;
+    background-color: rgba(37, 37, 37, 0.8);
+}
+
+.itemtext {
+    display: block;
+    margin-top: 50px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fotoproduto {
+    width: 400px;
+}
+
+li {
+    margin: 20px;
+    font-size: 30px;
+}
+
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color: azure;
+    margin: 30px;
+}
+
+h2 {
+    font-size: 40px;
+    text-align: center;
+    color: #FFAE00;
+}
+
+h3 {
+    color: azure;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+p{
+    color: azure;
+    font-size: 30px;
+}
+
+button {
+    font-size: 25px;
+    padding: 10px 20px ;
+    margin-top: 25px;
+    border-radius: 10px;
+    background-color: #FFAE00;
+    cursor: pointer;
+
+}
